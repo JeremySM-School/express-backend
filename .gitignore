@@ -1,0 +1,18 @@
+# Dependency directories
+node_modules/
+
+# Environment variables (Crucial for your Neon connection string!)
+.env
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Build directory (if you put your React build in the backend folder)
+dist/
+build/
